@@ -1,6 +1,6 @@
 # Kafkaplay
 
-A Kafka learning companion inspired by Kubeplay. Explore seven lessons with step-through simulations and knowledge checks, then follow the guided local quickstart. Lesson progress is stored in the browser.
+A Kafka learning companion inspired by Kubeplay. Explore 19 foundation and production-focused lessons with step-through simulations and knowledge checks, then follow the guided local quickstart. Lesson progress is stored in the browser.
 
 ## Run locally
 
